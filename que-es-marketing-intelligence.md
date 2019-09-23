@@ -1,0 +1,1 @@
+[que es marketing intelligence](http://www.somosdrv.com/wiki/que-es-el-marketing-intelligence/)
